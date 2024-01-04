@@ -1,3 +1,7 @@
+## r78
+- OpenCVを4.9.0に更新
+- 新しいオブジェクトトラッキングアルゴリズム(Vit)に対応(学習データを別途ダウンロードする必要あり)
+
 ## r63
 - OpenCVを4.8.0に更新
 - legacy版Trackerのアルゴリズム(BOOSTING, MEDIANFLOW, MOSSE, TLD)への対応を中止
